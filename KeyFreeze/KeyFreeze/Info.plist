@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>com.KeyFreeze.urlscheme</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>keyfreeze</string>
+            </array>
+        </dict>
+    </array>
+    <key>IntentsSupported</key>
+    <array>
+        <string>LockKeyboardIntent</string>
+        <string>UnlockKeyboardIntent</string>
+    </array>
+    <key>NSSiriUsageDescription</key>
+    <string>KeyFreeze uses Siri to lock or unlock your keyboard with voice commands.</string>
+</dict>
+</plist>
