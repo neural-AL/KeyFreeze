@@ -1,0 +1,92 @@
+name: Build, Release & Publish
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - '.github/**'
+      - '*.md'
+
+jobs:
+  build-and-release:
+    runs-on: macos-latest
+    permissions:
+      contents: write
+      packages: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@neural-AL'
+
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Bump version
+        id: version
+        run: |
+          npm version patch --no-git-tag-version
+          VERSION=$(node -p "require('./package.json').version")
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+          echo "tag=v$VERSION" >> $GITHUB_OUTPUT
+
+      - name: Build macOS app
+        run: |
+          xcodebuild \
+            -project KeyFreeze/KeyFreeze.xcodeproj \
+            -scheme KeyFreeze \
+            -configuration Release \
+            -derivedDataPath build \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            -quiet
+
+      - name: Zip the app
+        run: |
+          APP_PATH=$(find build -name "*.app" -maxdepth 6 | head -1)
+          echo "Found app at: $APP_PATH"
+          zip -r KeyFreeze.zip "$APP_PATH"
+
+      - name: Commit version bump and tag
+        run: |
+          git add package.json package-lock.json
+          git commit -m "chore: bump version to ${{ steps.version.outputs.version }} [skip ci]"
+          git tag ${{ steps.version.outputs.tag }}
+          git push origin main
+          git push origin ${{ steps.version.outputs.tag }}
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.tag }}
+          name: "KeyFreeze ${{ steps.version.outputs.tag }}"
+          body: |
+            ## KeyFreeze ${{ steps.version.outputs.tag }}
+
+            ### Install via npm
+            ```bash
+            npm install @neural-AL/keyfreeze
+            ```
+
+            ### Direct Download
+            Download `KeyFreeze.zip` below, unzip it, and move `KeyFreeze.app` to your Applications folder.
+          files: KeyFreeze.zip
+          generate_release_notes: true
+
+      - name: Publish to GitHub Packages
+        run: npm publish --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
