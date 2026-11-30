@@ -1,5 +1,10 @@
 # 🔒 KeyFreeze
 
+## 📦 Install via npm
+```bash
+npm install @neural-AL/keyfreeze
+```
+
 ## ✨ Overview
 KeyFreeze is a **macOS utility** that lets you **lock the keyboard** and activate a **cleaning mode**. When engaged, all physical‑keyboard input is disabled, so you can safely clean your Mac without triggering shortcuts or accidental typing. The UI is built with modern **SwiftUI** and follows Apple’s latest design guidelines.
 
