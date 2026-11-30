@@ -1,0 +1,372 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07944C7BC3D0AD9474DA506B /* KeyFreezeIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AB2C8CD97A108D5788E5A9 /* KeyFreezeIntents.swift */; };
+		09C292DC064F337B72E7B14C /* CleaningGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74D6066CD32A83C94F142389 /* CleaningGuideView.swift */; };
+		2021996A517186ABCF44ED6E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0BBDFDA7BF2E182C27A0A97 /* SettingsView.swift */; };
+		34AD96BAA430BD6DF2875854 /* OverlayWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E69F56938BBDA9CB34B01671 /* OverlayWindowController.swift */; };
+		35081DF0EB14681B69624E20 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 517137BB76649D6707F642DC /* Assets.xcassets */; };
+		6217B4B7DE77AF6168CDDCE5 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F2468DD742641CC2287A256 /* AppState.swift */; };
+		790BA5ECB26618B82D880EEA /* ThemeConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9C9FF38FA31625D8FE3FBF2 /* ThemeConfig.swift */; };
+		9590C80702EA1741034BABB5 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F034ACDEFBEFD18C948DE50 /* Cocoa.framework */; };
+		99F8D42CBA5E17400CA99925 /* CleaningHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 765EB1BB812EA219BBFC5BEB /* CleaningHistory.swift */; };
+		BD736EF509925A1D34963962 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F7BC71B723317E0A12AEEE4 /* DashboardView.swift */; };
+		DB745F160F2314A62D4B5A20 /* KeyboardLockManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4B5F301289FFF2FBE552832 /* KeyboardLockManager.swift */; };
+		E564FC8D438939DCA6B834DC /* KeyboardTesterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B05E83A1EAA97D7F6CBCB5 /* KeyboardTesterView.swift */; };
+		EAE366FFF689B5A63B42179A /* KeyFreezeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7E93A94A61956554059B81F /* KeyFreezeApp.swift */; };
+		ECC130D233462619CE37A9D5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C364B37F157C19FE32D5DE /* ContentView.swift */; };
+		EEB6EEE6C9ECD127A8AFB470 /* ShortcutConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC3570239B24C37164E4D15 /* ShortcutConfig.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0F7BC71B723317E0A12AEEE4 /* DashboardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		48B05E83A1EAA97D7F6CBCB5 /* KeyboardTesterView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardTesterView.swift; sourceTree = "<group>"; };
+		50F085F715E76981CEA9E6E7 /* KeyFreeze.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KeyFreeze.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		517137BB76649D6707F642DC /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5F2468DD742641CC2287A256 /* AppState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		60AB2C8CD97A108D5788E5A9 /* KeyFreezeIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyFreezeIntents.swift; sourceTree = "<group>"; };
+		74D6066CD32A83C94F142389 /* CleaningGuideView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CleaningGuideView.swift; sourceTree = "<group>"; };
+		765EB1BB812EA219BBFC5BEB /* CleaningHistory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CleaningHistory.swift; sourceTree = "<group>"; };
+		79C364B37F157C19FE32D5DE /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8F034ACDEFBEFD18C948DE50 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		A0BBDFDA7BF2E182C27A0A97 /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A9C9FF38FA31625D8FE3FBF2 /* ThemeConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ThemeConfig.swift; sourceTree = "<group>"; };
+		C7E93A94A61956554059B81F /* KeyFreezeApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyFreezeApp.swift; sourceTree = "<group>"; };
+		DEC3570239B24C37164E4D15 /* ShortcutConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShortcutConfig.swift; sourceTree = "<group>"; };
+		E69F56938BBDA9CB34B01671 /* OverlayWindowController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OverlayWindowController.swift; sourceTree = "<group>"; };
+		F4B5F301289FFF2FBE552832 /* KeyboardLockManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardLockManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CEFFBEB025F707770F06325B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9590C80702EA1741034BABB5 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5897A3D459BCEF6B2B56D66B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				50F085F715E76981CEA9E6E7 /* KeyFreeze.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		916E93B7F558331C50BBFBE8 = {
+			isa = PBXGroup;
+			children = (
+				5897A3D459BCEF6B2B56D66B /* Products */,
+				CEFF16D8FAA1087E40C818D7 /* Frameworks */,
+				DA4D4B5671D72CB2C065D220 /* KeyFreeze */,
+			);
+			sourceTree = "<group>";
+		};
+		CEFF16D8FAA1087E40C818D7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D788C06B8CA3E0A98C88E56E /* OS X */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D788C06B8CA3E0A98C88E56E /* OS X */ = {
+			isa = PBXGroup;
+			children = (
+				8F034ACDEFBEFD18C948DE50 /* Cocoa.framework */,
+			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		DA4D4B5671D72CB2C065D220 /* KeyFreeze */ = {
+			isa = PBXGroup;
+			children = (
+				5F2468DD742641CC2287A256 /* AppState.swift */,
+				74D6066CD32A83C94F142389 /* CleaningGuideView.swift */,
+				765EB1BB812EA219BBFC5BEB /* CleaningHistory.swift */,
+				79C364B37F157C19FE32D5DE /* ContentView.swift */,
+				0F7BC71B723317E0A12AEEE4 /* DashboardView.swift */,
+				C7E93A94A61956554059B81F /* KeyFreezeApp.swift */,
+				60AB2C8CD97A108D5788E5A9 /* KeyFreezeIntents.swift */,
+				F4B5F301289FFF2FBE552832 /* KeyboardLockManager.swift */,
+				48B05E83A1EAA97D7F6CBCB5 /* KeyboardTesterView.swift */,
+				E69F56938BBDA9CB34B01671 /* OverlayWindowController.swift */,
+				A0BBDFDA7BF2E182C27A0A97 /* SettingsView.swift */,
+				DEC3570239B24C37164E4D15 /* ShortcutConfig.swift */,
+				A9C9FF38FA31625D8FE3FBF2 /* ThemeConfig.swift */,
+				517137BB76649D6707F642DC /* Assets.xcassets */,
+			);
+			name = KeyFreeze;
+			path = KeyFreeze;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		63607376560F5265E1BAB4D9 /* KeyFreeze */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EB0589636DBDB1F083BAB1AA /* Build configuration list for PBXNativeTarget "KeyFreeze" */;
+			buildPhases = (
+				B4B2E4550C2231506E4B2B6F /* Sources */,
+				CEFFBEB025F707770F06325B /* Frameworks */,
+				CD42F79C987F1AC52E70AA95 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KeyFreeze;
+			productName = KeyFreeze;
+			productReference = 50F085F715E76981CEA9E6E7 /* KeyFreeze.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9A0C96D1122DA09829622F3A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = D35EB303CC43EB9FA9FE29CD /* Build configuration list for PBXProject "KeyFreeze" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 916E93B7F558331C50BBFBE8;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 5897A3D459BCEF6B2B56D66B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				63607376560F5265E1BAB4D9 /* KeyFreeze */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CD42F79C987F1AC52E70AA95 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35081DF0EB14681B69624E20 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B4B2E4550C2231506E4B2B6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6217B4B7DE77AF6168CDDCE5 /* AppState.swift in Sources */,
+				09C292DC064F337B72E7B14C /* CleaningGuideView.swift in Sources */,
+				99F8D42CBA5E17400CA99925 /* CleaningHistory.swift in Sources */,
+				ECC130D233462619CE37A9D5 /* ContentView.swift in Sources */,
+				BD736EF509925A1D34963962 /* DashboardView.swift in Sources */,
+				EAE366FFF689B5A63B42179A /* KeyFreezeApp.swift in Sources */,
+				07944C7BC3D0AD9474DA506B /* KeyFreezeIntents.swift in Sources */,
+				DB745F160F2314A62D4B5A20 /* KeyboardLockManager.swift in Sources */,
+				E564FC8D438939DCA6B834DC /* KeyboardTesterView.swift in Sources */,
+				34AD96BAA430BD6DF2875854 /* OverlayWindowController.swift in Sources */,
+				2021996A517186ABCF44ED6E /* SettingsView.swift in Sources */,
+				EEB6EEE6C9ECD127A8AFB470 /* ShortcutConfig.swift in Sources */,
+				790BA5ECB26618B82D880EEA /* ThemeConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		611AC218DE34DA239B43ABDC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B110A8F584EB4668283AEF00 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E4E75071364CEF2D0FFEDADB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KeyFreeze/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.KeyFreeze;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F05F8E0BAC1D140CDD36D9B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KeyFreeze/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.KeyFreeze;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D35EB303CC43EB9FA9FE29CD /* Build configuration list for PBXProject "KeyFreeze" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				611AC218DE34DA239B43ABDC /* Debug */,
+				B110A8F584EB4668283AEF00 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EB0589636DBDB1F083BAB1AA /* Build configuration list for PBXNativeTarget "KeyFreeze" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F05F8E0BAC1D140CDD36D9B5 /* Release */,
+				E4E75071364CEF2D0FFEDADB /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9A0C96D1122DA09829622F3A /* Project object */;
+}
