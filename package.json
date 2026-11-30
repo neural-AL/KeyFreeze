@@ -1,6 +1,6 @@
 {
   "name": "@neural-AL/keyfreeze",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "KeyFreeze – lock your keyboard and trackpad while cleaning your Mac screen",
   "main": "index.js",
   "scripts": {
