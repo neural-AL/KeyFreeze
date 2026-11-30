@@ -7,6 +7,7 @@ on:
     paths-ignore:
       - '.github/**'
       - '*.md'
+  workflow_dispatch:
 
 jobs:
   build-and-release:
@@ -37,6 +38,33 @@ jobs:
       - name: Bump version
         id: version
         run: |
+          BASE_VERSION=$(node <<'NODE'
+          const { execFileSync } = require('node:child_process');
+          const current = require('./package.json').version;
+          const versions = [current, ...execFileSync('git', ['tag', '--list', 'v[0-9]*'], { encoding: 'utf8' })
+            .split(/\r?\n/)
+            .filter(Boolean)
+            .map(tag => tag.slice(1))];
+          const parse = version => {
+            const match = version.match(/^(\d+)\.(\d+)\.(\d+)$/);
+            return match ? match.slice(1).map(Number) : null;
+          };
+          const validVersions = versions.filter(version => parse(version));
+          if (validVersions.length === 0) {
+            throw new Error('No valid semver versions found in package.json or git tags');
+          }
+          validVersions.sort((a, b) => {
+            const left = parse(a);
+            const right = parse(b);
+            for (let i = 0; i < left.length; i++) {
+              if (left[i] !== right[i]) return left[i] - right[i];
+            }
+            return 0;
+          });
+          process.stdout.write(validVersions.at(-1));
+          NODE
+          )
+          npm version "$BASE_VERSION" --no-git-tag-version
           npm version patch --no-git-tag-version
           VERSION=$(node -p "require('./package.json').version")
           echo "version=$VERSION" >> $GITHUB_OUTPUT
