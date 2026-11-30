@@ -1,0 +1,7 @@
+build/
+DerivedData/
+.DS_Store
+**/.DS_Store
+buildDerivedData/
+KeyFreeze.xcodeproj/project.xcworkspace/xcuserdata/**
+KeyFreeze/.gitignore 2
