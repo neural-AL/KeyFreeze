@@ -1,6 +1,6 @@
 {
   "name": "@com_44/keyfreeze",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Install the KeyFreeze macOS app from GitHub Releases",
   "files": [
     "scripts/install-app.js"
