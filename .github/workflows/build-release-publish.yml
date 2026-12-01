@@ -116,7 +116,7 @@ jobs:
 
             ### Install via npm
             ```bash
-            npm install -g @neural-al/keyfreeze
+            npm install -g @com_44/keyfreeze
             ```
             The installer downloads `KeyFreeze.zip` from this public release and installs `KeyFreeze.app` in `/Applications`.
 

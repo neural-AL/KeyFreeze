@@ -2,7 +2,7 @@
 
 ## 📦 Install via npm
 ```bash
-npm install -g @neural-al/keyfreeze
+npm install -g @com_44/keyfreeze
 ```
 On macOS, this downloads the latest `KeyFreeze.zip` from the public GitHub Releases and installs `KeyFreeze.app` in `/Applications`. The installer does not overwrite an existing app and reports an error if your account cannot write to `/Applications`.
 
@@ -59,11 +59,11 @@ xcodebuild test -scheme KeyFreeze -destination "platform=macOS"
 ## 📦 npm Package (macOS App Installer)
 ### Installation
 ```bash
-npm install -g @neural-al/keyfreeze
+npm install -g @com_44/keyfreeze
 ```
 The package installs the GUI app from the latest public GitHub release into `/Applications`. Open `KeyFreeze.app` from Applications as usual. It is macOS-only and requires write permission to `/Applications`; an existing `KeyFreeze.app` is left untouched.
 
-Maintainers: automated npm releases require a repository Actions secret named `NPM` with publish access to `@neural-al/keyfreeze`.
+Maintainers: automated npm releases require a repository Actions secret named `NPM` with publish access to `@com_44/keyfreeze`.
 
 ---
 

@@ -39,7 +39,7 @@ jobs:
           PACKAGE_NAME=$(node -p "require('./package.json').name")
           PACKAGE_VERSION=$(node -p "require('./package.json').version")
 
-          if [ "$PACKAGE_NAME" != "@neural-al/keyfreeze" ]; then
+          if [ "$PACKAGE_NAME" != "@com_44/keyfreeze" ]; then
             echo "Unexpected npm package name: $PACKAGE_NAME"
             exit 1
           fi

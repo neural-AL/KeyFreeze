@@ -46,14 +46,14 @@ function findAppBundles(directory) {
 
 function permissionError(cause) {
   return new Error(
-    `Cannot install KeyFreeze.app to ${APPLICATIONS_PATH}. Ensure your account can write there, then retry npm install -g @neural-al/keyfreeze.`,
+    `Cannot install KeyFreeze.app to ${APPLICATIONS_PATH}. Ensure your account can write there, then retry npm install -g @com_44/keyfreeze.`,
     { cause },
   );
 }
 
 async function installApp() {
   if (process.env.npm_config_global !== 'true') {
-    console.log('Skipping app installation: install KeyFreeze globally with `npm install -g @neural-al/keyfreeze`.');
+    console.log('Skipping app installation: install KeyFreeze globally with `npm install -g @com_44/keyfreeze`.');
     return;
   }
 
