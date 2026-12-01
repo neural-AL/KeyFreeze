@@ -68,15 +68,20 @@ Maintainers: automated npm releases require a repository Actions secret named `N
 ---
 
 ## 🎙️ Siri & Shortcuts Integration
-`KeyFreezeIntents.swift` defines several `AppIntent` structs:
-- `LockKeyboardIntent`
-- `UnlockKeyboardIntent`
-- `ToggleKeyboardLockIntent`
-- `StartCleaningModeIntent`
-- `StartScreenCleaningModeIntent`
-These appear in the **Shortcuts** app and can be invoked via Siri, e.g.:
-- **“Hey Siri, lock keyboard with KeyFreeze.”**
-- **“Hey Siri, start cleaning mode.”**
+Control KeyFreeze hands-free—**no shortcut setup required**.
+
+1. Enable Siri on your Mac in **System Settings**.
+2. Say either command using your Siri wake phrase:
+
+   - **“Hey Siri, lock keyboard with KeyFreeze.”**
+   - **“Hey Siri, unlock keyboard with KeyFreeze.”**
+
+Keep Siri's voice activation available so you can unlock your keyboard without
+typing. You can also find KeyFreeze actions in the **Shortcuts** app and add
+them to your own shortcuts.
+
+**More commands:** “Toggle keyboard lock with KeyFreeze,” “Start cleaning mode
+with KeyFreeze,” and “Start screen cleaning with KeyFreeze.”
 
 ---
 
@@ -104,3 +109,5 @@ KeyFreeze is released under the **MIT License**.
 ---
 
 *Generated on 2026‑11‑30.*
+
+
