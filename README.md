@@ -2,8 +2,9 @@
 
 ## 📦 Install via npm
 ```bash
-npm install @neural-AL/keyfreeze
+npm install -g keyfreeze
 ```
+On macOS, this downloads the latest `KeyFreeze.zip` from the public GitHub Releases and installs `KeyFreeze.app` in `/Applications`. The installer does not overwrite an existing app and reports an error if your account cannot write to `/Applications`.
 
 ## ✨ Overview
 KeyFreeze is a **macOS utility** that lets you **lock the keyboard** and activate a **cleaning mode**. When engaged, all physical‑keyboard input is disabled, so you can safely clean your Mac without triggering shortcuts or accidental typing. The UI is built with modern **SwiftUI** and follows Apple’s latest design guidelines.
@@ -17,7 +18,7 @@ KeyFreeze is a **macOS utility** that lets you **lock the keyboard** and activat
 - **Custom shortcuts** – Configure a hot‑key to toggle the lock.
 - **Theming** – Light/Dark mode with a configurable color palette.
 - **Siri & Shortcuts** – AppIntents expose lock/unlock, toggle, and cleaning modes to Siri and the Shortcuts app.
-- **CLI via npm** – A pre‑compiled binary packaged as an npm module (`keyfreeze`) so the functionality can be used from the terminal or scripts.
+- **npm installer** – Installs the latest released `KeyFreeze.app` in `/Applications`.
 
 ---
 
@@ -55,28 +56,14 @@ xcodebuild test -scheme KeyFreeze -destination "platform=macOS"
 
 ---
 
-## 📦 npm Package (CLI Wrapper)
+## 📦 npm Package (macOS App Installer)
 ### Installation
 ```bash
-npm i -g keyfreeze   # installs the `keyfreeze` command globally
+npm install -g keyfreeze
 ```
-> The package bundles pre‑compiled macOS binaries for both Intel (`x86_64`) and Apple Silicon (`arm64`).
+The package installs the GUI app from the latest public GitHub release into `/Applications`. Open `KeyFreeze.app` from Applications as usual. It is macOS-only and requires write permission to `/Applications`; an existing `KeyFreeze.app` is left untouched.
 
-### Usage
-```bash
-keyfreeze lock          # lock the keyboard
-keyfreeze unlock        # unlock the keyboard
-keyfreeze toggle        # toggle lock state
-keyfreeze clean         # start timed cleaning mode
-keyfreeze screen        # start screen‑cleaning mode (overlay)
-```
-The CLI invokes the same Swift implementation used by the GUI, so behavior is identical.
-
-#### Building the npm binary yourself (optional)
-1. Add a **Command‑Line Tool** target that forwards arguments to `AppState`.
-2. Build for `x86_64` and `arm64` (`xcodebuild -scheme KeyFreezeCLI …`).
-3. Place the binaries in `bin/keyfreeze-macOS-x86_64` and `bin/keyfreeze-macOS-arm64`.
-4. Publish with the `package.json` wrapper.
+Maintainers: automated npm releases require a repository Actions secret named `NPM_TOKEN` with publish access to the `keyfreeze` package.
 
 ---
 

@@ -27,8 +27,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          registry-url: 'https://npm.pkg.github.com'
-          scope: '@neural-AL'
+          registry-url: 'https://registry.npmjs.org/'
 
       - name: Configure git
         run: |
@@ -92,9 +91,13 @@ jobs:
 
       - name: Zip the app
         run: |
-          APP_PATH=$(find build -name "*.app" -maxdepth 6 | head -1)
+          APP_PATH=$(find build -maxdepth 6 -type d -name "KeyFreeze.app" -print -quit)
+          if [ -z "$APP_PATH" ]; then
+            echo "KeyFreeze.app not found in build output"
+            exit 1
+          fi
           echo "Found app at: $APP_PATH"
-          zip -r KeyFreeze.zip "$APP_PATH"
+          ditto -c -k --sequesterRsrc --keepParent "$APP_PATH" KeyFreeze.zip
 
       - name: Commit version bump and tag
         run: |
@@ -114,15 +117,16 @@ jobs:
 
             ### Install via npm
             ```bash
-            npm install @neural-AL/keyfreeze
+            npm install -g keyfreeze
             ```
+            The installer downloads `KeyFreeze.zip` from this public release and installs `KeyFreeze.app` in `/Applications`.
 
             ### Direct Download
             Download `KeyFreeze.zip` below, unzip it, and move `KeyFreeze.app` to your Applications folder.
           files: KeyFreeze.zip
           generate_release_notes: true
 
-      - name: Publish to GitHub Packages
+      - name: Publish to npm
         run: npm publish --access public
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

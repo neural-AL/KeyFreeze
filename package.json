@@ -1,11 +1,18 @@
 {
-  "name": "@neural-AL/keyfreeze",
+  "name": "keyfreeze",
   "version": "1.0.3",
-  "description": "KeyFreeze – lock your keyboard and trackpad while cleaning your Mac screen",
-  "main": "index.js",
+  "description": "Install the KeyFreeze macOS app from GitHub Releases",
+  "files": [
+    "scripts/install-app.js"
+  ],
   "scripts": {
-    "download": "curl -L -o KeyFreeze.zip https://github.com/neural-AL/KeyFreeze/releases/latest/download/KeyFreeze.zip && unzip -o KeyFreeze.zip -d ./KeyFreeze-App",
-    "postinstall": "npm run download"
+    "postinstall": "node scripts/install-app.js"
+  },
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=18"
   },
   "author": "neural-AL",
   "license": "MIT",
@@ -18,6 +25,7 @@
   },
   "homepage": "https://github.com/neural-AL/KeyFreeze#readme",
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com/"
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
   }
 }
