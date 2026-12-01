@@ -14,7 +14,6 @@ jobs:
     runs-on: macos-latest
     permissions:
       contents: write
-      packages: write
 
     steps:
       - name: Checkout code
@@ -117,7 +116,7 @@ jobs:
 
             ### Install via npm
             ```bash
-            npm install -g keyfreeze
+            npm install -g @neural-al/keyfreeze
             ```
             The installer downloads `KeyFreeze.zip` from this public release and installs `KeyFreeze.app` in `/Applications`.
 
@@ -129,4 +128,4 @@ jobs:
       - name: Publish to npm
         run: npm publish --access public
         env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM }}
