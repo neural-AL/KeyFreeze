@@ -1,6 +1,6 @@
 {
   "name": "@neural-al/keyfreeze",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Install the KeyFreeze macOS app from GitHub Releases",
   "files": [
     "scripts/install-app.js"
