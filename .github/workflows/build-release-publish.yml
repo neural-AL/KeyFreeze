@@ -118,7 +118,7 @@ jobs:
             ```bash
             npm install -g @com_44/keyfreeze
             ```
-            The installer downloads `KeyFreeze.zip` from this public release and installs `KeyFreeze.app` in `/Applications`.
+            The installer downloads `KeyFreeze.zip` from this public release, installs `KeyFreeze.app` in `/Applications`, and opens it.
 
             ### Direct Download
             Download `KeyFreeze.zip` below, unzip it, and move `KeyFreeze.app` to your Applications folder.

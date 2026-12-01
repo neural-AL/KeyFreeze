@@ -117,6 +117,15 @@ async function installApp() {
     }
 
     console.log(`Installed ${APP_NAME} to ${targetPath}.`);
+    try {
+      execFileSync('/usr/bin/open', [targetPath], { stdio: 'inherit' });
+    } catch (error) {
+      throw new Error(
+        `Installed ${APP_NAME}, but could not open it automatically. Open it manually at ${targetPath}.`,
+        { cause: error },
+      );
+    }
+    console.log(`Opened ${APP_NAME}.`);
   } finally {
     rmSync(downloadDirectory, { recursive: true, force: true });
     if (stagingDirectory) {

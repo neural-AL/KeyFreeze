@@ -4,7 +4,7 @@
 ```bash
 npm install -g @com_44/keyfreeze
 ```
-On macOS, this downloads the latest `KeyFreeze.zip` from the public GitHub Releases and installs `KeyFreeze.app` in `/Applications`. The installer does not overwrite an existing app and reports an error if your account cannot write to `/Applications`.
+On macOS, this downloads the latest `KeyFreeze.zip` from the public GitHub Releases, installs `KeyFreeze.app` in `/Applications`, and opens it. The installer does not overwrite an existing app and reports an error if your account cannot write to `/Applications`.
 
 ## ✨ Overview
 KeyFreeze is a **macOS utility** that lets you **lock the keyboard** and activate a **cleaning mode**. When engaged, all physical‑keyboard input is disabled, so you can safely clean your Mac without triggering shortcuts or accidental typing. The UI is built with modern **SwiftUI** and follows Apple’s latest design guidelines.
@@ -61,7 +61,7 @@ xcodebuild test -scheme KeyFreeze -destination "platform=macOS"
 ```bash
 npm install -g @com_44/keyfreeze
 ```
-The package installs the GUI app from the latest public GitHub release into `/Applications`. Open `KeyFreeze.app` from Applications as usual. It is macOS-only and requires write permission to `/Applications`; an existing `KeyFreeze.app` is left untouched.
+The package installs the GUI app from the latest public GitHub release into `/Applications` and opens it automatically. It is macOS-only and requires write permission to `/Applications`; an existing `KeyFreeze.app` is left untouched.
 
 Maintainers: automated npm releases require a repository Actions secret named `NPM` with publish access to `@com_44/keyfreeze`.
 
